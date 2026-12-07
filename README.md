@@ -76,10 +76,3 @@ Open the notebook in Jupyter Notebook or Google Colab and execute the cells sequ
 | Final Columns            | 38     |
 | Remaining Duplicate Rows | 0      |
 
-## Author
-
-**Kimaya Pramod Suryawanshi**
-
-Computer Engineering Student
-
-HR Data Analyst Intern
