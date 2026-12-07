@@ -1,83 +1,85 @@
-# HR Employee Data Collection, Cleaning & Validation using Python
+# HR Data Cleaning and Preparation
 
 ## Project Overview
+This project focuses on cleaning and preparing an HR dataset using Python and Pandas as part of an HR Data Analyst Internship.
 
-This project focuses on collecting, exploring, cleaning, and validating an HR employee dataset using Python. The objective is to prepare structured and reliable data for further HR analytics.
-
-The project demonstrates practical data preparation techniques using Pandas and NumPy, including data quality assessment, data type inspection, categorical and numerical analysis, consistency checks, and data cleaning.
-
-## Objectives
-
-- Load and understand an HR employee dataset.
-- Assess data quality and identify potential issues.
-- Examine missing values and duplicate records.
-- Analyze numerical and categorical variables.
-- Validate selected business rules and data consistency.
-- Prepare and export a cleaned dataset.
+The objective is to improve data quality, handle inconsistencies, validate records, and prepare the dataset for further analysis.
 
 ## Dataset Information
-
-- **Dataset:** IBM HR Analytics Employee Attrition Dataset
-- **Records:** 1,470
-- **Original columns:** 35
-- **Cleaned columns:** 32
-- **Format:** CSV
-
-The dataset is fictional and intended for educational and analytical purposes. It does not represent verified employee records from an actual organization.
+- **Original Dataset:** Messy_HR_Dataset.csv
+- **Original Records:** 3,150
+- **Original Columns:** 39
+- **Final Records:** 3,000
+- **Final Columns:** 38
 
 ## Tools & Technologies
-
 - Python
 - Pandas
 - NumPy
 - Google Colab
-- Git and GitHub
+- Excel / CSV
+
+## Methodology
+1. Initial data assessment
+2. Duplicate record identification and removal
+3. Unnecessary column removal
+4. Date format standardization
+5. Missing value analysis
+6. Categorical data inspection and text standardization
+7. Email and Employee ID validation
+8. Numerical data validation
+9. Data type correction
+10. Final data validation and export
 
 ## Project Structure
 
 ```text
-hr-data-collection-preparation/
+HR-Data-Cleaning/
 │
 ├── data/
-│   ├── raw_HR_data.csv
-│   └── cleaned_HR_data.csv
+│   └── Messy_HR_Dataset.csv
+│
+├── output/
+│   └── HR_Cleaned_Dataset.csv
 │
 ├── notebooks/
-│   └── HR_Data_Collection_and_Preparation.ipynb
+│   └── HR_Data_Cleaning.ipynb
 │
 ├── README.md
-└── .gitignore
+└── requirements.txt
 ```
 
-## Data Preparation Workflow
+## How to Run
 
-1. Dataset collection and loading
-2. Initial dataset inspection
-3. Data type assessment
-4. Missing value and duplicate assessment
-5. Categorical data assessment
-6. Numerical data profiling
-7. Cross-column validation
-8. Data cleaning and preparation
-9. Final validation and export
+Clone the repository:
 
-## Key Results
+```bash
+git clone <https://github.com/kimayasuryawanshi25-art/hr-data-collection-preparation.git>
+```
 
-- Analyzed 1,470 employee records.
-- Assessed all 35 original columns.
-- Found no missing values or duplicate rows.
-- Identified three constant columns.
-- Removed the three constant columns from the analytical working copy.
-- Obtained a cleaned dataset with 1,470 records and 32 columns.
-- Verified the exported CSV by loading it back into Pandas.
+Install dependencies:
 
-## Project Deliverables
+```bash
+pip install -r requirements.txt
+```
 
-- **Jupyter Notebook:** Python code and execution outputs.
-- **Raw Dataset:** Original dataset, retained unchanged.
-- **Cleaned Dataset:** Prepared dataset after the documented cleaning process.
-- **Methodology Report:** Detailed explanation of the workflow, assessment, cleaning, and validation.
+Open the notebook in Jupyter Notebook or Google Colab and execute the cells sequentially.
 
----
+## Final Dataset Summary
 
-*This project was completed as part of a Data Analyst Internship – Week 1: Data Collection & Preparation.*
+|          Metric          | Result |
+|--------------------------|--------|
+| Original Records         | 3,150  |
+| Cleaned Records          | 3,000  |
+| Duplicate Rows Removed   | 150    |
+| Columns Removed          | 1      |
+| Final Columns            | 38     |
+| Remaining Duplicate Rows | 0      |
+
+## Author
+
+**Kimaya Pramod Suryawanshi**
+
+Computer Engineering Student
+
+HR Data Analyst Intern
